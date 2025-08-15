@@ -1,0 +1,15 @@
+# Telegram Bot Token
+# Получите токен у @BotFather в Telegram
+TELEGRAM_TOKEN=your_telegram_bot_token_here
+
+# GigaChat OAuth Credentials (для активации ИИ)
+# Получите на https://developers.sber.ru/
+GIGACHAT_CLIENT_ID=your_client_id_here
+GIGACHAT_CLIENT_SECRET=your_client_secret_here
+
+# Старый способ (если у вас есть прямой API ключ)
+# GIGACHAT_API_KEY=your_gigachat_api_key_here
+
+# Настройки парсинга
+REQUEST_TIMEOUT=30
+MAX_RETRIES=3 
